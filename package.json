@@ -1,0 +1,13 @@
+{
+  "name": "cartforge",
+  "version": "1.0.0",
+  "description": "CartForge Jenkins Project",
+  "main": "src/app.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp src/app.js dist/app.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
